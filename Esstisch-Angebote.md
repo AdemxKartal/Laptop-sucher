@@ -1,0 +1,38 @@
+# Ausziehbare Esstische auf Kleinanzeigen – 50 km um 71067 (Stand 16.12.2026)
+
+Grundlage: Anforderungsprofil in [Esstisch-Recherche.md](Esstisch-Recherche.md), Abschnitt 7.
+
+**Suchumfang:** 17 Suchbegriffe in den Kategorien „Küche & Esszimmer“ und „Wohnzimmer“, bis 650 €. Das ergab 2.261 Anzeigen. Davon blieben 852 ausziehbare Tische ohne Glas, Keramik oder Hochglanz. 112 Detailseiten habe ich gelesen. Alle Anzeigen waren am 16.12.2026 in den Suchergebnissen online.
+**Einschränkung:** Fotos konnte ich nicht ansehen, weil der Bildserver von Kleinanzeigen in dieser Umgebung gesperrt ist. Material und Zustand stammen deshalb aus dem Anzeigentext. Bitte die Fotos selbst prüfen.
+
+Score = Material/Verarbeitung 30 % + Maßpassung 25 % + Preis-Leistung 25 % + Zustand 10 % + Auszugskomfort 10 %.
+„k. A.“ = keine Angabe in der Anzeige.
+
+| # | Tisch | Preis | Maße (L × T) → ausgezogen | Material laut Anzeige | Auszug | Zustand | Ort (km) | Score | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Kernbuche massiv, geölt, **mit 4 Musterring-Stühlen** | 649 € VB (Set) | 160 × 90 → 200/240 | Kernbuche massiv, geölt | **Frontslide mit 2 × 40 cm Klappeinlage (integriert)** | Sehr gut, „keine Kratzer“ | Pfullingen (33) | **8,7** | [Link](https://www.kleinanzeigen.de/s-anzeige/esstisch-massiv-aus-kernbuche-160x90cm-ausziehbar-mit-stuehlen/3590181855-86-8202) |
+| 2 | Schreiner-Maßanfertigung, Platte 4 cm, mit Sitzbank | 290 € VB | **180 × 90** → 230/280 | Buche massiv, lackiert | 2 Ansteckplatten à 50 cm (separat lagern) | Sehr gut | Winnenden (31) | **8,6** | [Link](https://www.kleinanzeigen.de/s-anzeige/esstisch-buche-massiv-lackiert-mit-sitzbank-und-2-ansteckplatten/3589507686-86-8474) |
+| 3 | Eiche massiv, geölt | 600 € | 160 × 90 → 237 | Eiche massiv, geölt | **Klappmechanismus, Platte im Tisch verstaut** | Sehr gepflegt | Remshalden (31) | **8,35** | [Link](https://www.kleinanzeigen.de/s-anzeige/esstisch-eiche-massivholz-eichetisch-geoelt-160x90cm-ausziehbar/3594622639-88-8385) |
+| 4 | Kirschbaum massiv, **mit 6 Stühlen** | 240 € (Festpreis) | **180 × 100** → 260 | Kirschbaum massiv | k. A. | Gut, normale Spuren | Mühlacker (26) | **8,35** | [Link](https://www.kleinanzeigen.de/s-anzeige/massiver-esstisch-kirschbaum-ausziehbar-180-260-mit-6-stuehlen/3554022596-88-8428) |
+| 5 | Buche massiv, mit 8 Korbstühlen (Anzeige von 06/2025) | 130 € VB | 180 × 90 → 260 | Buche massiv | 2 Ansteckplatten à 40 cm | Gut, 2 Stühle beschädigt | Pforzheim (30) | 8,35 | [Link](https://www.kleinanzeigen.de/s-anzeige/massiver-esszimmertisch-inkl-8-stuehle-180x90-auf-260-erweiterbar/3105321930-86-9271) |
+| 6 | Buche Echtholz | 150 € VB | 170 × 95 → 215/260 | Buche Echtholz | 2 Einsätze à 45 cm | Sehr gut, leichte Spuren | Remchingen (40) | 8,15 | [Link](https://www.kleinanzeigen.de/s-anzeige/ausziehbarer-esstisch-170-260-cm-buche-echtholz/3558368648-88-8245) |
+| 7 | Schreiner-Maßanfertigung (Anzeige von 03/2022) | 333 € VB | **160 × 100** → 200/240 | Buche massiv | 2 Ansteckplatten à 40 cm | k. A. | Filderstadt (15) | 8,15 | [Link](https://www.kleinanzeigen.de/s-anzeige/unverwuestlicher-massiver-klassiker-flexibles-platzwunder-tisch/2062798070-86-8892) |
+| 8 | **Wössner** (Neupreis laut Verkäufer 2.000 €) | 250 € VB | 185 × 95 → 240/295 | k. A. | 55 cm je Seite | Leichte Spuren | Kirchheim/Teck (33) | 8,05 | [Link](https://www.kleinanzeigen.de/s-anzeige/esstisch-woessner-/3597297161-86-8464) |
+| 9 | Eiche massiv | 300 € | 160 × 100 → 210/260 | Eiche massiv | 2 Ansteckplatten à 50 cm | Kleiner Riss, Rotkohl-Fleck (abschleifbar) | Karlsruhe (50) | 8,0 | [Link](https://www.kleinanzeigen.de/s-anzeige/massiver-esstisch-aus-eiche-160-cm-erweiterbar-auf-260-cm/3591705815-86-9197) |
+| 10 | Massivholz | 130 € VB | 160 × 90 → 200/240 | Massivholz (Art k. A.) | 2 Platten à 40 cm, seitlich einschiebbar | Sehr gut | Freiberg a. N. (25) | 8,0 | [Link](https://www.kleinanzeigen.de/s-anzeige/massivholz-esstisch-mit-2-verlaengerungsplatten/3590202090-86-8900) |
+| 11 | „Echtholz“ (doppelt eingestellt: 3600166847) | **50 €** | 160 × 90 → 260 | Echtholz (Art k. A.) | k. A. | Gut | Nürtingen (25) | 8,0 | [Link](https://www.kleinanzeigen.de/s-anzeige/ausziehbarer-esstisch-massivholz-90x160-cm-bis-260-cm/3600612977-86-8219) |
+| 12 | Eiche hell | 139 € VB | 170 × 95 → 215/260 | Eiche (massiv oder Furnier k. A.) | 2 × 45 cm, unter dem Tisch verstaubar | k. A. | Neuhausen/F. (18) | 7,95 | [Link](https://www.kleinanzeigen.de/s-anzeige/esstisch-eiche-hell/3598767706-86-8436) |
+| 13 | Kernbuche | 200 € VB | 160 × 90 → 200/240 (+ selbstgebaute 60-cm-Platte) | Kernbuche | Ansteckplatten 2 × 40 cm | Gut | Fellbach (21) | 7,85 | [Link](https://www.kleinanzeigen.de/s-anzeige/esstisch-160-200-220-240/3595454721-86-8889) |
+| 14 | Nussbaum massiv, oval, **nur komplett mit 10 Leder-Armlehnstühlen** | 300 € VB | 160 × 100 → bis 360 | Nussbaum massiv, Metallschienen | 4 Einlegeplatten à 50 cm | Leichte Spuren | Gernsbach (45) | 7,8 | [Link](https://www.kleinanzeigen.de/s-anzeige/esszimmer-nussbaum-massiv-tisch-ausziehbar-bis-360-cm-10-stuehl/3565779171-86-8986) |
+| 15 | Erle | 100 € | 160 × 100 → bis 360 | Erle | 4 Einlegeplatten | Sehr gut bis auf 4 kleine Brandflecken | Nürtingen (25) | 7,7 | [Link](https://www.kleinanzeigen.de/s-anzeige/ausziehtisch-erle-fuer-max-14-personen/3551877312-88-8219) |
+| 16 | Buche natur, oval | 180 € VB | 160 × 95 → 250 | Buche (massiv k. A.) | 2 innenliegende Einlegeplatten | Gepflegt | Walheim (32) | 7,65 | [Link](https://www.kleinanzeigen.de/s-anzeige/esstisch-buche-natur-160-250-x-95/3561265813-86-8678) |
+| 17 | Sheesham massiv, mit Bank | 150 € VB | 160 × 90 → 250 | Sheesham massiv | 2 Ansteckplatten à 45 cm | Sollte abgeschliffen und geölt werden | Backnang (38) | 7,6 | [Link](https://www.kleinanzeigen.de/s-anzeige/massiver-sheesham-esstisch-ausziehbar/3590216827-86-8355) |
+| 18 | Buche massiv/Leimholz, Platten im Tisch | 420 € VB | 160 × 90 → k. A. | Buche massiv | Integriert, Platten laufen mechanisch mit | Gut | Loßburg (ca. 60 km, außerhalb des Radius) | 7,6 | [Link](https://www.kleinanzeigen.de/s-anzeige/vollholz-tisch/3566250201-86-17626) |
+| 19 | Holztisch aus Büroauflösung | **verschenkt** (Spende erbeten) | 160 × 90 → 250 | k. A. | 2 Einlegeplatten à 45 cm | Gut | Weil im Schönbuch (13) | 7,4 | [Link](https://www.kleinanzeigen.de/s-anzeige/ausziehbarer-holztisch-160-250-cm-zu-verschenken/3601049898-86-8785) |
+| 20 | Kirschbaum furniert | **verschenkt** | 180 × 90 → k. A. | Kirschbaum-Furnier | 1 Zusatzplatte | Gebrauchsspuren | Ebhausen (30) | 7,4 | [Link](https://www.kleinanzeigen.de/s-anzeige/zu-verschenken-esstisch-kirschbaum-furniert-180-x-90-cm/3571139205-88-8235) |
+| 21 | Massivholz | 400 € ohne Stühle (Titel sagt 350 €) | 160 × 90 → 240 | Massivholz | k. A. | Kratzer | Esslingen (20) | 6,95 | [Link](https://www.kleinanzeigen.de/s-anzeige/grosser-ausziehbarer-esstisch-aus-massivholz-160-bis-240-cm/3575927064-86-9070) |
+| 22 | Extendo (Designer) | 550 € VB | 160 × 90 → 240 | Eiche-Furnier, Stahlgestell | 2 Einleger | Ein paar raue Stellen | Ilsfeld (40) | 6,9 | [Link](https://www.kleinanzeigen.de/s-anzeige/esstisch-von-extendo-ausziehbar/3580109331-86-19880) |
+
+**Aussortiert:** Grundmaß unter 155 cm (z. B. Wössner 140 × 90 für 40 € und viele 120–140er), ausgezogen kürzer als 215 cm (Niehoff weiß 160 → 210, Buche schwarz 160 → 205), Glas, Keramik, Hochglanz, Dekor- oder Folienplatten (Sonoma-/Eichenoptik), Neuware-Händler mit 18-mm-Spanplatten, rund, Anzeigen außerhalb von 50 km.
+
+**Hinweis zum Raum:** Bei 3,5–4,5 m Raumlänge passen ausgezogen etwa 220–260 cm. Bei Tischen, die auf über 260 cm wachsen, im Alltag nur eine Platte nutzen.

@@ -63,3 +63,28 @@ Raumbedarf ausgezogen: 260 + 2 × 80 = **ca. 4,2 m Länge** und 100 + 2 × 80 = 
 - **Gebraucht** (Kleinanzeigen): **[Erfahrung]** hochwertige Tische oft für 30–50 % des Neupreises, weil sie schwer und abholpflichtig sind. Das ist ein Vorteil für Käufer in der Region.
 
 Hinweis: Eine Stiftung-Warentest-Prüfung ausziehbarer Esstische ist nicht bekannt ([beste-testsieger](https://www.beste-testsieger.de/esstisch-ausziehbar/)). Viele „Test“-Seiten sind Vergleichsportale ohne eigene Prüfung.
+
+## 7. Euer Anforderungsprofil (aus dem Interview am 16.12.2026)
+
+| Punkt | Eure Antwort | Was daraus folgt |
+|---|---|---|
+| Personen | Alltag 2–4, maximal 8 | Grundmaß 160–180 cm. Ausgezogen **mindestens ca. 220 cm**, gut sind 240 cm |
+| Raum | mittel, ca. 3,5–4,5 m lang | Ausgezogen höchstens **Raumlänge minus ca. 1,6 m**, also etwa 220–260 cm |
+| Nutzung | Homeoffice/Hausaufgaben, oft Gäste, Essen zu zweit/dritt | Die Platte muss im Alltag etwas aushalten. Der Auszug sollte leicht gehen und von einer Person bedienbar sein |
+| Material | Massivholz geölt oder lackiert/Furnier | **Ausgeschlossen:** Keramik, Glas, Folie/Melamin. Geölt ist ein Plus, weil sich Spuren vom Arbeiten anschleifen lassen |
+| Auszug | egal | Integrierte Platte (Butterfly/Synchron) gibt einen **Bonus**, weil sie schnell geht und nichts gelagert werden muss |
+| Stühle | kommen neu dazu | Keine Einschränkung. Später auf mindestens 62 cm Platz unter der Zarge achten |
+| Stil/Form/Farbe | alles | Rechteckig und oval sind gleichwertig |
+| Budget | bis 600 €, gern gebraucht | Suche auf Kleinanzeigen bis 600 € (VB-Angebote leicht darüber mit Verhandlungsspielraum) |
+| Suchgebiet/Transport | 71067, 50 km, Kombi/Transporter vorhanden | Selbstabholer-Angebote sind ideal |
+| Zustand | leichte Spuren okay | Wasserränder und Kratzer auf geöltem Holz sind kein Ausschluss |
+
+**Bewertungsschema für die Angebote:**
+
+| Kriterium | Gewicht |
+|---|---|
+| Material und Verarbeitung | 30 % |
+| Passung der Maße (Grundmaß und Auszug) | 25 % |
+| Preis-Leistung | 25 % |
+| Zustand | 10 % |
+| Auszugskomfort | 10 % |
